@@ -262,3 +262,12 @@ AI 设置里把「系统托盘」开关打开了，会重新启用插件自带�
 
 - 桌宠引擎与插件：[dsh-pet](https://www.npmjs.com/package/dsh-pet) 0.4.9
 - 运行时：[Node.js](https://nodejs.org/) 24.15.0、[Electron](https://www.electronjs.org/) 43.3.0
+
+## 来源与许可
+
+本框架基于开源项目 [dsh-pet](https://github.com/PC2005-cloud/dsh-pet)（作者 PC2005-cloud）0.4.9 改造而来：把原本依附于 DSH 环境的桌宠，改造成可在 Windows 桌面全局独立运行的版本（自带 Node、Electron 与插件依赖，解压双击 `dsh-pet.exe` 即可使用）。按 dsh-pet 的二创约定，在此附上原作者 GitHub 地址：<https://github.com/PC2005-cloud/dsh-pet>
+
+- 代码：MIT，见 [LICENSE](LICENSE)；随包的 `plugin/dsh-pet` 保留其上游 LICENSE。
+- 内置角色素材（莉莉、蓝毛小女仆等动画与配图）：非官方同人素材，以 CC BY-NC-SA 4.0 发布（署名、非商业、相同方式共享）；角色形象权利归其权利人所有。详见 [NOTICE.md](NOTICE.md)。
+- 莉莉桌宠素材包单独发布：<https://github.com/114514code/lili-desktop-pet>
+- 仓库不含 Electron / Node 运行时与 `node_modules`（见 `.gitignore`）；开箱即用的完整包请从 Releases 下载。
