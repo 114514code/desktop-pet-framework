@@ -1,0 +1,32 @@
+# 运行期日志与状态
+**/logs.txt
+**/trace.log
+**/*.log
+pet-watch/state.json
+pet-watch/watch.pid
+
+# 用户数据 / 本地运行时（含 token、API Key、缓存）
+dsh-pet-standalone-home/dsh-pet/standalone-runtime.json
+dsh-pet-standalone-home/dsh-pet/standalone-ai.json
+dsh-pet-standalone-home/dsh-pet/standalone-ai.json.*
+dsh-pet-standalone-home/dsh-pet/memory.json
+dsh-pet-standalone-home/dsh-pet/electron-profile/
+dsh-pet-standalone-home/dsh-pet/pet-backups/
+dsh-pet-standalone-home/dsh-pet/voice-cache/
+pet-center/ud/
+winenv/
+
+# 本机覆盖（如需要）
+dsh-pet-standalone-home/dsh-pet/standalone-ai.local.json
+pet-watch/config.local.json
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# 运行时与依赖（随包分发，不进仓库）
+electron/
+node/
+**/node_modules/
